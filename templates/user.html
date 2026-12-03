@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}My account | Rigit Zoo{% endblock %}
+{% block content %}
+<h1>Welcome, {{ session.get('username') }}</h1><p>You are logged in. You can view your booking requests here.</p>
+<a class="button" href="{{ url_for('booking') }}">Make a booking</a>
+<h2>Your bookings</h2>
+{% if bookings %}<div class="panel">{% for booking in bookings %}<p><strong>{{ booking.booking_type }}</strong> — {{ booking.visit_date }} — {{ booking.number_of_visitors }} visitor(s)</p>{% endfor %}</div>
+{% else %}<p>You have not made a booking yet.</p>{% endif %}
+{% endblock %}

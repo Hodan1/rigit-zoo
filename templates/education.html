@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Education | Rigit Zoo{% endblock %}
+{% block content %}
+<h1>Education</h1>
+<p>Explore these learning activities about animals and their environments.</p>
+<section class="cards">
+  <article class="card"><h2>Animal habitats</h2><p>Research where an animal lives, what it eats and how its habitat supports its survival.</p></article>
+  <article class="card"><h2>Adaptations</h2><p>Explain how body features and behaviours help animals survive in their environments.</p></article>
+  <article class="card"><h2>Conservation</h2><p>Discuss threats to wildlife and suggest ways people can help protect animals.</p></article>
+</section>
+<article class="card">
+    <img src="{{ url_for('static', filename='images/elephants.jpg') }}"
+         alt="Wildlife at Rigit Zoo">
+
+    <div class="card-content">
+        <h3>Explore wildlife</h3>
+        <p>Meet fascinating animals and discover the habitats they call home.</p>
+        <a href="{{ url_for('about') }}" class="card-link">
+            Discover more →
+        </a>
+    </div>
+</article>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Contact | Rigit Zoo{% endblock %}
+{% block content %}
+<h1>Contact us</h1><p>Complete the form to send us a message.</p>
+<form class="form" method="POST" action="{{ url_for('contact') }}">
+  <label for="name">Name</label><input id="name" name="name" type="text" value="{{ name|default('') }}" required>
+  <label for="email">Email address</label><input id="email" name="email" type="email" value="{{ email|default('') }}" required>
+  <label for="message">Message</label><textarea id="message" name="message" rows="5" required>{{ message|default('') }}</textarea>
+  <button type="submit">Send message</button>
+</form>
+{% endblock %}

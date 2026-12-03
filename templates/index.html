@@ -1,0 +1,61 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home | Rigit Zoo{% endblock %}
+
+{% block content %}
+
+<main class="container">
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">DISCOVER • LEARN • PROTECT</p>
+            <h1>Welcome to Rigit Zoo</h1>
+            <p>Discover amazing wildlife, explore fascinating habitats and create unforgettable memories.</p>
+            <a class="button" href="{{ url_for('booking') }}">Book your visit</a>
+        </div>
+    </section>
+
+    <section class="explore">
+        <div class="section-heading">
+            <p class="eyebrow">EXPLORE RIGIT ZOO</p>
+            <h2>Something for everyone</h2>
+            <p>Discover wildlife, learn something new and plan your next adventure.</p>
+        </div>
+
+        <div class="cards">
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='images/elephant.jpg') }}" alt="Lion at Rigit Zoo">
+                <div class="card-content">
+                    <h3>Explore wildlife</h3>
+                    <p>Meet fascinating animals and discover the habitats they call home.</p>
+                    <a href="{{ url_for('about') }}" class="card-link">Discover more →</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='images/giraffe.jpg') }}" alt="Wildlife education">
+                <div class="card-content">
+                    <h3>Education</h3>
+                    <p>Find educational activities and resources for pupils and teachers.</p>
+                    <a href="{{ url_for('education') }}" class="card-link">Explore education →</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='images/hero.jpg') }}" alt="Zoo grounds">
+                <div class="card-content">
+                    <h3>Plan your visit</h3>
+                    <p>Get ready for your visit and create an account to manage your bookings.</p>
+                    <a href="{{ url_for('register') }}" class="card-link">Get started →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+{% endblock %}
+

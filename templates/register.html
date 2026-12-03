@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Register | Rigit Zoo{% endblock %}
+{% block content %}
+<h1>Create an account</h1><p>Register to make a zoo booking.</p>
+<form class="form" method="POST" action="{{ url_for('register') }}">
+  <label for="username">Username</label><input id="username" name="username" type="text" minlength="3" value="{{ username|default('') }}" autocomplete="username" required>
+  <label for="email">Email address</label><input id="email" name="email" type="email" value="{{ email|default('') }}" autocomplete="email" required>
+  <label for="password">Password (at least 8 characters)</label><input id="password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+  <label for="confirm_password">Confirm password</label><input id="confirm_password" name="confirm_password" type="password" minlength="8" autocomplete="new-password" required>
+  <button type="submit">Register</button>
+</form>
+<p>Already have an account? <a href="{{ url_for('login') }}">Log in</a>.</p>
+{% endblock %}
